@@ -4,7 +4,7 @@
     "@fingerprintjs/fingerprintjs": "^4.6.0",
     "@kuru-labs/kuru-sdk": "^0.0.36",
     "2captcha": "^3.0.5-2",
-    "axios": "^1.7.9",
+    "axios": "^1.12.0",
     "bestcaptchasolver": "^1.1.6",
     "bestcaptchasolver-client": "^1.1.6",
     "chalk": "^4.1.2",
